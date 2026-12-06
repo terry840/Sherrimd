@@ -1,0 +1,275 @@
+<script>
+const CONFIG = {
+  brandName: "𝙎𝙃𝙀𝙍𝙍𝙄 𝙈𝘿",
+  bannerImageUrl: "https://i.postimg.cc/13LVCCG9/file-00000000e8d88211bee6af6a82cc139c.png",
+  ownerNumber: "923711179019",
+  ownerName: "SHERRI MD",
+  channelLink: "https://whatsapp.com/channel/0029VbE7pyfAu3aRl0QLcU1Q",
+  backendUrl: "https://web-production-4abfe.up.railway.app"
+};
+</script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080b13">
+<meta name="description" content="Connect your WhatsApp session with a secure pairing code.">
+<title>Pairing Studio</title>
+<style>
+:root{color-scheme:dark;--bg:#080b13;--panel:#101624;--panel2:#131d2d;--line:rgba(255,255,255,.09);--text:#f4f7fb;--muted:#8d9aaf;--mint:#65f0c1;--blue:#7a9cff;--danger:#ff7185;--radius:23px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,rgba(76,111,220,.19),transparent 35%),radial-gradient(ellipse at 90% 18%,rgba(57,219,171,.11),transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+.wrap{width:min(100% - 32px,1000px);margin:auto;position:relative;padding:24px 0 46px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}.brand-mini{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#c5d0e2;font-weight:800}.brand-dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 16px var(--mint)}.status{display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.035);font-size:11px;font-weight:750;color:var(--muted)}.status i{width:7px;height:7px;border-radius:50%;background:#788397}.status.online i{background:var(--mint);box-shadow:0 0 12px var(--mint)}.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:30px;background:linear-gradient(130deg,rgba(23,34,55,.96),rgba(12,19,31,.94));padding:28px 22px 24px;text-align:center;box-shadow:0 24px 80px rgba(0,0,0,.28)}.hero:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:rgba(101,240,193,.09);filter:blur(55px);right:-110px;top:-130px;pointer-events:none}.logo-frame{width:108px;height:108px;margin:0 auto 18px;padding:4px;border-radius:29px;background:linear-gradient(140deg,var(--mint),#6888ff);box-shadow:0 10px 36px rgba(101,240,193,.16)}.logo-frame img{width:100%;height:100%;object-fit:cover;border-radius:25px;background:#182234}.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--mint);font-weight:850}.hero h1{font-size:clamp(26px,7vw,43px);line-height:1.1;letter-spacing:-.045em;margin:9px 0 10px;overflow-wrap:anywhere}.hero p{max-width:460px;margin:0 auto;color:var(--muted);font-size:13px;line-height:1.7}.owner{margin-top:18px;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.045);border:1px solid var(--line);font-size:11px;color:#c4cfdf}.owner b{color:#fff}.channel{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:18px;padding:12px 18px;border-radius:13px;text-decoration:none;color:#07130f;background:var(--mint);font-size:12px;font-weight:900;box-shadow:0 8px 24px rgba(101,240,193,.15);transition:.2s}.channel:active{transform:scale(.98)}.section-label{display:flex;align-items:center;gap:10px;margin:28px 2px 13px;color:#b9c5d7;font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.section-label:after{content:"";height:1px;flex:1;background:var(--line)}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat{min-width:0;padding:16px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(20,30,47,.92),rgba(13,19,30,.92))}.stat-top{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:10px;font-weight:750}.stat-icon{width:27px;height:27px;display:grid;place-items:center;border-radius:9px;background:rgba(122,156,255,.12);color:var(--blue);font-size:13px}.stat strong{display:block;margin-top:12px;font-size:27px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.stat small{display:block;margin-top:3px;color:#718097;font-size:10px}.main-grid{display:grid;grid-template-columns:1fr;gap:14px}.panel{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:linear-gradient(145deg,rgba(18,27,43,.97),rgba(12,18,29,.97));box-shadow:0 18px 50px rgba(0,0,0,.16)}.panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}.panel h2{margin:0;font-size:19px;letter-spacing:-.03em}.panel-head p{margin:6px 0 0;color:var(--muted);font-size:11px;line-height:1.6}.step{width:32px;height:32px;flex:0 0 auto;display:grid;place-items:center;border-radius:11px;background:rgba(101,240,193,.1);color:var(--mint);font-size:12px;font-weight:900}.field-label{display:block;margin:0 0 8px;color:#c5cfdd;font-size:11px;font-weight:750}.number-row{display:grid;grid-template-columns:88px minmax(0,1fr);gap:9px}.field{width:100%;height:49px;border:1px solid rgba(255,255,255,.11);border-radius:13px;background:#0a111d;color:#fff;padding:0 13px;outline:none;font:600 14px inherit;min-width:0;transition:border .2s,box-shadow .2s}.field:focus{border-color:rgba(101,240,193,.7);box-shadow:0 0 0 3px rgba(101,240,193,.09)}.field::placeholder{color:#59677c}.hint{margin:9px 1px 17px;color:#748198;font-size:10px;line-height:1.55}.primary{width:100%;height:51px;border:0;border-radius:14px;background:linear-gradient(100deg,#65f0c1,#82d9d0);color:#06130f;font-size:12px;font-weight:950;letter-spacing:.035em;cursor:pointer;box-shadow:0 10px 25px rgba(101,240,193,.12);transition:transform .18s,opacity .18s}.primary:active{transform:scale(.99)}.primary:disabled{opacity:.55;cursor:wait}.result{display:none;margin-top:16px;padding:16px;border:1px solid rgba(101,240,193,.25);border-radius:16px;background:rgba(101,240,193,.055)}.result.show{display:block}.result-top{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--mint);font-size:10px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.countdown{color:#d5dfed;font-size:11px;letter-spacing:0;text-transform:none}.code{margin:13px 0;display:flex;justify-content:center;gap:8px;font-size:clamp(27px,8vw,38px);font-weight:950;letter-spacing:.13em;font-variant-numeric:tabular-nums;color:#fff}.copy{width:100%;height:40px;border:1px solid rgba(101,240,193,.3);border-radius:11px;background:rgba(101,240,193,.1);color:var(--mint);font-size:11px;font-weight:850;cursor:pointer}.result-note{text-align:center;margin:11px 0 0;color:#91a0b5;font-size:10px;line-height:1.6}.steps{display:grid;gap:13px}.how{display:flex;gap:12px;align-items:flex-start}.how-num{width:27px;height:27px;flex:0 0 auto;border:1px solid rgba(122,156,255,.25);border-radius:9px;display:grid;place-items:center;color:var(--blue);font-size:11px;font-weight:900}.how b{display:block;font-size:12px;margin:1px 0 4px}.how span{display:block;color:var(--muted);font-size:10px;line-height:1.6}.commands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.command{padding:13px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025);min-width:0}.command code{display:block;color:var(--mint);font-size:12px;font-weight:850}.command span{display:block;margin-top:5px;color:var(--muted);font-size:10px;line-height:1.4}.toast{position:fixed;z-index:10;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));width:min( calc(100% - 32px),420px);transform:translate(-50%,18px);opacity:0;pointer-events:none;padding:13px 15px;border-radius:13px;background:#182438;border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.4);font-size:12px;line-height:1.5;transition:.22s}.toast.show{opacity:1;transform:translate(-50%,0)}.toast.error{border-color:rgba(255,113,133,.4);color:#ffc2cb}.toast.success{border-color:rgba(101,240,193,.35);color:#b8ffe8}.footer{text-align:center;color:#637188;font-size:10px;margin:26px 0 0;line-height:1.7}.footer strong{color:#9ba9bc}
+@media(min-width:700px){.wrap{padding-top:32px}.hero{padding:34px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.main-grid{grid-template-columns:1.1fr .9fr}.commands{grid-template-columns:repeat(3,minmax(0,1fr))}.panel{padding:23px}}
+@media(max-width:360px){.wrap{width:calc(100% - 22px)}.hero{padding:23px 15px}.panel{padding:16px}.number-row{grid-template-columns:78px minmax(0,1fr)}.commands{gap:7px}.command{padding:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand-mini"><span class="brand-dot"></span><span>PAIRING STUDIO</span></div>
+    <div class="status" id="apiStatus"><i></i><span id="statusText">Checking server</span></div>
+  </header>
+
+  <section class="hero">
+    <div class="logo-frame"><img id="brandLogo" alt="Brand logo"></div>
+    <div class="eyebrow">WhatsApp · Multi Device</div>
+    <h1 id="brandTitle"></h1>
+    <p>Connect your WhatsApp account in a few simple steps. Generate a secure pairing code and link your session.</p>
+    <div class="owner">✦ <span>Managed by</span> <b id="ownerName"></b></div><br>
+    <a class="channel" id="channelLink" target="_blank" rel="noopener noreferrer">Join WhatsApp Channel <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <div class="section-label">Live network overview</div>
+  <section class="stats" aria-label="Live server statistics">
+    <article class="stat"><div class="stat-top"><span>Total users</span><span class="stat-icon">◉</span></div><strong id="totalUsers">—</strong><small>Across the network</small></article>
+    <article class="stat"><div class="stat-top"><span>Connected sessions</span><span class="stat-icon">⌁</span></div><strong id="activeSessions">—</strong><small>Currently connected</small></article>
+    <article class="stat"><div class="stat-top"><span>New today</span><span class="stat-icon">↗</span></div><strong id="dailyNew">—</strong><small>Daily registrations</small></article>
+    <article class="stat"><div class="stat-top"><span>Total paired</span><span class="stat-icon">✓</span></div><strong id="totalPaired">—</strong><small>Successful pairings</small></article>
+  </section>
+
+  <div class="section-label">Connect your device</div>
+  <div class="main-grid">
+    <section class="panel">
+      <div class="panel-head"><div><h2>Get pairing code</h2><p>Enter your WhatsApp number with its country code.</p></div><span class="step">01</span></div>
+      <form id="pairForm" novalidate>
+        <label class="field-label" for="countryCode">Phone number</label>
+        <div class="number-row">
+          <input class="field" id="countryCode" type="tel" inputmode="numeric" autocomplete="tel-country-code" value="92" aria-label="Country code">
+          <input class="field" id="phoneNumber" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="Your phone number" aria-label="Phone number">
+        </div>
+        <p class="hint">Enter digits only. Do not include the leading + sign; the country code is included automatically.</p>
+        <button class="primary" id="pairButton" type="submit">GENERATE PAIRING CODE&nbsp; →</button>
+      </form>
+      <div class="result" id="pairResult" aria-live="polite">
+        <div class="result-top"><span>Your pairing code</span><span class="countdown" id="countdown">02:00 remaining</span></div>
+        <div class="code" id="pairCode">--------</div>
+        <button class="copy" id="copyButton" type="button">▢ &nbsp; COPY CODE</button>
+        <p class="result-note">Open WhatsApp → Linked devices → Link a device → Link with phone number instead. Enter this code before it expires.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><div><h2>How to connect</h2><p>Follow these steps to link your WhatsApp session.</p></div><span class="step">02</span></div>
+      <div class="steps">
+        <div class="how"><span class="how-num">1</span><div><b>Enter your number</b><span>Select your country code and type your WhatsApp number.</span></div></div>
+        <div class="how"><span class="how-num">2</span><div><b>Generate a code</b><span>Tap the generate button and wait for your unique pairing code.</span></div></div>
+        <div class="how"><span class="how-num">3</span><div><b>Open Linked devices</b><span>In WhatsApp, open Settings and choose Linked devices.</span></div></div>
+        <div class="how"><span class="how-num">4</span><div><b>Enter the code</b><span>Choose Link with phone number instead and enter the code shown here.</span></div></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="section-label">Command showcase</div>
+  <section class="panel">
+    <div class="panel-head"><div><h2>Bot command guide</h2><p>A quick look at common bot command shortcuts.</p></div><span class="step">03</span></div>
+    <div class="commands">
+      <div class="command"><code>.menu</code><span>View the command menu</span></div>
+      <div class="command"><code>.alive</code><span>Check bot availability</span></div>
+      <div class="command"><code>.ping</code><span>Check response speed</span></div>
+      <div class="command"><code>.owner</code><span>View owner information</span></div>
+      <div class="command"><code>.help</code><span>Get command guidance</span></div>
+      <div class="command"><code>.runtime</code><span>View session runtime</span></div>
+    </div>
+  </section>
+  <footer class="footer">A clean, simple device-linking experience<br><strong id="footerBrand"></strong></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const API = CONFIG.backendUrl.replace(/\/+$/, "");
+  let countdownInterval = null;
+  let toastTimeout = null;
+  let remainingSeconds = 0;
+  let currentCode = "";
+
+  $("brandTitle").textContent = CONFIG.brandName;
+  $("footerBrand").textContent = CONFIG.brandName;
+  $("ownerName").textContent = CONFIG.ownerName;
+  $("brandLogo").src = CONFIG.bannerImageUrl;
+  $("brandLogo").alt = CONFIG.brandName + " logo";
+  $("channelLink").href = CONFIG.channelLink;
+
+  function showToast(message, type = "success") {
+    const toast = $("toast");
+    toast.textContent = message;
+    toast.className = "toast show " + type;
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => toast.className = "toast", 3600);
+  }
+
+  async function request(path, options = {}) {
+    const response = await fetch(API + path, {
+      ...options,
+      headers: { "Content-Type": "application/json", ...(options.headers || {}) },
+      cache: "no-store"
+    });
+    let data;
+    try { data = await response.json(); }
+    catch { throw new Error("The server returned an unexpected response. Please try again."); }
+    if (!response.ok) {
+      const fallback = response.status === 429 ? "A pairing is already in progress. Please wait a moment."
+        : response.status === 503 ? "Pairing capacity is full. Please try again later."
+        : response.status === 500 ? "Could not generate a pairing code. Please try again."
+        : response.status === 400 ? "Invalid phone number. Please check and try again."
+        : "Request failed. Please try again.";
+      throw new Error(data && data.error ? data.error : fallback);
+    }
+    return data;
+  }
+
+  async function checkHealth() {
+    const status = $("apiStatus");
+    try {
+      const data = await request("/api/health");
+      const online = data && data.status === "ok";
+      status.classList.toggle("online", online);
+      $("statusText").textContent = online ? "API Online" : "API Offline";
+    } catch {
+      status.classList.remove("online");
+      $("statusText").textContent = "API Offline";
+    }
+  }
+
+  async function loadStats() {
+    try {
+      const data = await request("/api/stats");
+      if (!data || data.ok !== true) return;
+      $("totalUsers").textContent = Number(data.totalUsers ?? 0).toLocaleString();
+      $("activeSessions").textContent = Number(data.activeSessions ?? 0).toLocaleString();
+      $("dailyNew").textContent = Number(data.dailyNew ?? 0).toLocaleString();
+      $("totalPaired").textContent = Number(data.totalPaired ?? 0).toLocaleString();
+    } catch {
+      // Keep the last successfully displayed statistics.
+    }
+  }
+
+  function formatTime(seconds) {
+    const mins = Math.floor(seconds / 60).toString().padStart(2, "0");
+    const secs = (seconds % 60).toString().padStart(2, "0");
+    return mins + ":" + secs;
+  }
+
+  function stopCountdown() {
+    if (countdownInterval) clearInterval(countdownInterval);
+    countdownInterval = null;
+  }
+
+  function startCountdown(seconds) {
+    stopCountdown();
+    remainingSeconds = Math.max(0, Math.floor(Number(seconds) || 0));
+    $("countdown").textContent = formatTime(remainingSeconds) + " remaining";
+    countdownInterval = setInterval(() => {
+      remainingSeconds = Math.max(0, remainingSeconds - 1);
+      $("countdown").textContent = remainingSeconds > 0
+        ? formatTime(remainingSeconds) + " remaining"
+        : "Code expired";
+      if (remainingSeconds <= 0) stopCountdown();
+    }, 1000);
+  }
+
+  function showPairingCode(code, expiresIn) {
+    currentCode = String(code || "").replace(/[^a-z0-9]/gi, "").toUpperCase();
+    const displayCode = currentCode.length === 8
+      ? currentCode.slice(0, 4) + "-" + currentCode.slice(4)
+      : currentCode;
+    $("pairCode").textContent = displayCode;
+    $("pairResult").classList.add("show");
+    startCountdown(expiresIn);
+    $("pairResult").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  $("pairForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const country = $("countryCode").value.replace(/\D/g, "");
+    const local = $("phoneNumber").value.replace(/\D/g, "");
+    const number = (country + local).replace(/\D/g, "");
+    if (number.length < 10 || number.length > 15) {
+      showToast("Please enter a valid phone number containing 10 to 15 digits, including country code.", "error");
+      return;
+    }
+
+    const button = $("pairButton");
+    button.disabled = true;
+    button.textContent = "GENERATING...";
+    try {
+      const data = await request("/api/pair", {
+        method: "POST",
+        body: JSON.stringify({
+          number,
+          brand: {
+            name: CONFIG.brandName,
+            banner: CONFIG.bannerImageUrl,
+            owner: CONFIG.ownerNumber,
+            ownerName: CONFIG.ownerName,
+            channel: CONFIG.channelLink
+          }
+        })
+      });
+      if (!data || !data.code) throw new Error("The server did not return a pairing code. Please try again.");
+      showPairingCode(data.code, data.expiresIn);
+      showToast("Your pairing code is ready.", "success");
+    } catch (error) {
+      const message = error instanceof TypeError
+        ? "Could not reach server, please try again"
+        : (error.message || "Could not reach server, please try again");
+      showToast(message, "error");
+    } finally {
+      button.disabled = false;
+      button.textContent = "GENERATE PAIRING CODE  →";
+    }
+  });
+
+  $("copyButton").addEventListener("click", async () => {
+    if (!currentCode) return;
+    try {
+      await navigator.clipboard.writeText(currentCode);
+      showToast("Pairing code copied to clipboard.", "success");
+    } catch {
+      const textArea = document.createElement("textarea");
+      textArea.value = currentCode;
+      textArea.style.position = "fixed";
+      textArea.style.opacity = "0";
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand("copy");
+        showToast("Pairing code copied to clipboard.", "success");
+      } catch {
+        showToast("Copy is not available on this browser. Please copy the code manually.", "error");
+      }
+      textArea.remove();
+    }
+  });
+
+  checkHealth();
+  loadStats();
+  setInterval(loadStats, 30000);
+  setInterval(checkHealth, 30000);
+})();
+</script>
+</body>
+</html>
